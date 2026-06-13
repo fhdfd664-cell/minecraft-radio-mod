@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "radiomod",
+    "name": "YouTube Radio Mod",
+    "description": "Блок радио который воспроизводит аудио потоки с YouTube через сервер",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["RadioMod"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
